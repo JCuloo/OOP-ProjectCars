@@ -1,0 +1,2 @@
+Tema: upravljanje vozniim parkom
+vozni park se sastoji od vise vrsta vozila koja imaju svako svoju klasu koja je child klasa klase vozila
